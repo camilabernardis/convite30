@@ -8,7 +8,7 @@
 
 Interactive personal web invitation built for a **30th birthday celebration** themed around **90s nostalgia** (*"30 a idade do sucesso"*), combining HTML5, CSS3, video, GIFs, and classic pop-culture imagery into a shareable digital invite. Created while learning front-end fundamentals with support from ChatGPT and developer forums like StackOverflow.
 
-[![Access Repository](https://img.shields.io/badge/🌐_Access_Repository-8257e5?style=for-the-badge&labelColor=1a1a1a)](https://github.com/camilabernardis)
+[![Access live project](https://img.shields.io/badge/🌐_Access_Repository-8257e5?style=for-the-badge&labelColor=1a1a1a)](https://camilabernardis.github.io/convite30/))
 
 ---
 
@@ -91,7 +91,7 @@ Developed by **Camila Bernardis** — Systems Analysis and Development Student (
 
 Projeto web pessoal desenvolvido para criar um **convite personalizado de aniversário de 30 anos** com temática dos **anos 90** (*"30 a idade do sucesso"*), reunindo HTML5, CSS3, vídeo, GIF e referências visuais nostálgicas em uma página compartilhável. Feito enquanto ainda estava aprendendo grande parte dos fundamentos de programação, com apoio do ChatGPT e de fóruns na internet como o StackOverflow.
 
-[![Acessar Repositório](https://img.shields.io/badge/🌐_Acessar_Repositório-8257e5?style=for-the-badge&labelColor=1a1a1a)](https://github.com/camilabernardis)
+[![Acessar projeto online](https://img.shields.io/badge/🌐_Access_Repository-8257e5?style=for-the-badge&labelColor=1a1a1a)](https://camilabernardis.github.io/convite30/))
 
 ---
 
