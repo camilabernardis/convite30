@@ -1,5 +1,5 @@
 body {
-    background-image: url("/src/img/dcccfe7da274ddb46be812324ab6c43f.jpg");
+    background-image: url("../img/dcccfe7da274ddb46be812324ab6c43f.jpg");
     background-attachment: fixed;
     background-color: black;
     margin: 0;
@@ -20,7 +20,7 @@ body {
 #convite {
     font-family: cursive;
     padding: 10px;
-    background-image: url("/src/img/cadernoo.png");
+    background-image: url("../img/cadernoo.png");
     background-size: cover;
     background-color: blanchedalmond;
     margin: 0 auto; 
@@ -31,23 +31,25 @@ body {
 #julio {
     max-width: 70%; 
     display: block; 
-    margin-right: 40%
+    margin-right: 40%;
 }
 
-#buffy{
+#buffy {
     max-width: 70%;
     display: block;
     margin-left: 60%;
 }
-#blossom { max-width: 70%;
+
+#blossom {
+    max-width: 70%;
     display: block;
-    margin-right: 40%
+    margin-right: 40%;
 }
 
 #regras {
     font-family: cursive;
     padding: 40px;
-    background-image: url("/src/img/cadernoo.png");
+    background-image: url("../img/cadernoo.png");
     background-size: cover;
     margin: 0 auto;
     max-width: 80%;
@@ -64,23 +66,25 @@ body {
     width: 15%;
     max-width: 100%;
 }
+
 #imagens-container {
     display: flex;
 }
+
 #imagens-container img {
     max-width: 50%; 
-    margin-right: 10px
+    margin-right: 10px;
 }
+
 #friends, #sms, #local {
     max-width: 100%;
     display: block;
     margin: 0 auto;
 }
 
-#friends{
+#friends {
     aspect-ratio: 1/1;
     object-fit: none;
-
 }
 
 #vem {
